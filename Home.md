@@ -42,6 +42,7 @@
 - [[Derefトレイト詳解：参照外しと型強制の仕組み]]
 - [[型強制（Type Coercion）]]
 - [[暗黙的な参照外し（Deref Coercion）]]
+- [[Some(ref mut ...) VS as_mut()]]
 
 </details>
 
