@@ -37,6 +37,7 @@
 <details>
 <summary>Tips</summary>
 
+- [[ちょいTips]]
 - [[静的ディスパッチと動的ディスパッチの使い分け]]
 - [[Derefトレイト詳解：参照外しと型強制の仕組み]]
 - [[型強制（Type Coercion）]]
