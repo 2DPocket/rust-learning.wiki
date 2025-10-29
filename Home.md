@@ -52,7 +52,7 @@
 </details>
 
 <details>
-<summary>参考サイトリンク</summary>
+<summary>GDI, GDI+</summary>
 
 [Crate windows ドキュメント](https://microsoft.github.io/windows-docs-rs/doc/windows/index.html)
 
