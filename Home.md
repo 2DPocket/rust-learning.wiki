@@ -44,10 +44,10 @@
 
 </details>
 
-
+<details>
 <summary>参考サイトリンク</summary>
 
-[[Rust] チュートリアル⑥　高度な型〜高度な関数とクロージャまで](https://qiita.com/osorezugoing/items/66fc3406e3aff046f0a2)
+[Rust チュートリアル⑥　高度な型〜高度な関数とクロージャまで](https://qiita.com/osorezugoing/items/66fc3406e3aff046f0a2)
 
 </details>
 
