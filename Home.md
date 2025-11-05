@@ -44,6 +44,7 @@
 - [[暗黙的な参照外し（Deref Coercion）]]
 - [[Some(ref mut ...) VS as_mut()]]
 - [[useのself as xxx]]
+- [[Rc Re＜Cell＜T＞＞ と Rc::get_mut]]
 
 </details>
 
