@@ -60,3 +60,4 @@
 - [[useのself as xxx]]
 - [[Rc Re＜Cell＜T＞＞ と Rc::get_mut]]
 - [[グローバル変数をmainの先頭で初期化]]
+- [[javascript bluebirdのmapはを実現するクレート]]
