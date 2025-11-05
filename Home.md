@@ -61,3 +61,4 @@
 - [[Rc Re＜Cell＜T＞＞ と Rc::get_mut]]
 - [[グローバル変数をmainの先頭で初期化]]
 - [[javascript bluebirdのmapはを実現するクレート]]
+- [[ilterの戻り値の型impl Iterator＜＞とiterの戻り値の型Iter＜＞の違い]]
