@@ -35,21 +35,6 @@
 </details>
 
 <details>
-<summary>Tips</summary>
-
-- [[ちょいTips]]
-- [[静的ディスパッチと動的ディスパッチの使い分け]]
-- [[Derefトレイト詳解：参照外しと型強制の仕組み]]
-- [[型強制（Type Coercion）]]
-- [[暗黙的な参照外し（Deref Coercion）]]
-- [[Some(ref mut ...) VS as_mut()]]
-- [[useのself as xxx]]
-- [[Rc Re＜Cell＜T＞＞ と Rc::get_mut]]
-- [[グローバル変数をmainの先頭で初期化]]
-
-</details>
-
-<details>
 <summary>参考サイトリンク</summary>
 
 [Rust チュートリアル⑥　高度な型〜高度な関数とクロージャまで](https://qiita.com/osorezugoing/items/66fc3406e3aff046f0a2)
@@ -64,3 +49,14 @@
 </details>
 
 [The Rust Programming Language 日本語版](https://doc.rust-jp.rs/book-ja/title-page.html#the-rust-programming-language-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88)
+
+# Tips
+- [[ちょいTips]]
+- [[静的ディスパッチと動的ディスパッチの使い分け]]
+- [[Derefトレイト詳解：参照外しと型強制の仕組み]]
+- [[型強制（Type Coercion）]]
+- [[暗黙的な参照外し（Deref Coercion）]]
+- [[Some(ref mut ...) VS as_mut()]]
+- [[useのself as xxx]]
+- [[Rc Re＜Cell＜T＞＞ と Rc::get_mut]]
+- [[グローバル変数をmainの先頭で初期化]]
