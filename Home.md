@@ -43,6 +43,7 @@
 - [[型強制（Type Coercion）]]
 - [[暗黙的な参照外し（Deref Coercion）]]
 - [[Some(ref mut ...) VS as_mut()]]
+- [[useのself as xxx]]
 
 </details>
 
