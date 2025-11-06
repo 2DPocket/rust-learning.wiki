@@ -19,7 +19,7 @@ Bluebirdの`map`に最も近いのは、イテレータをストリームに変�
 [dependencies]
 tokio = { version = "1", features = ["full"] }
 tokio-stream = "0.1"
-futures = "0.3" # tokio-streamが依存関係に含んでいますが、明示してもOK
+futures-util = "0.3"
 ```
 
 #### 🧑‍💻 サンプルコード (Tokio)
@@ -29,13 +29,12 @@ futures = "0.3" # tokio-streamが依存関係に含んでいますが、明示�
 ```rust
 use std::time::Duration;
 use tokio::time::sleep;
-// StreamExtトレイトをインポートすることが重要
-use tokio_stream::{self as stream, StreamExt};
+use futures_util::stream::StreamExt;
+use tokio_stream as stream;
 
 // 1つの非同期タスク（ダミー）
 async fn process_item(item: i32) -> String {
     println!("[{}] タスク開始", item);
-    // 1秒かかる非同期処理をシミュレート
     sleep(Duration::from_secs(1)).await;
     println!("[{}] タスク完了", item);
     format!("processed: {}", item)
@@ -43,33 +42,20 @@ async fn process_item(item: i32) -> String {
 
 #[tokio::main]
 async fn main() {
-    let items = 0..100; // 100個のアイテム
-    let concurrency_limit = 5; // 同時に実行する最大数
+    let items = 0..100;
+    let concurrency_limit = 5;
 
     println!("--- Stream処理開始 (buffered) ---");
 
-    let stream = stream::iter(items)
-        .map(process_item); // 1. Futureを作成
-
-    // 2. 最大5個ずつ並行実行し、結果をVecに集める
-    //    buffered() は順序を維持します
-    let results = stream
+    let stream_future = stream::iter(items)
+        .map(process_item)
         .buffered(concurrency_limit)
-        .collect::<Vec<String>>()
-        .await;
+        .collect::<Vec<String>>();
+
+    let results = stream_future.await;
 
     println!("--- Stream処理完了 ---");
-    // 順序が維持されていることを確認
-    // println!("結果: {:?}", results);
-
-    // --- 別解: 順序不問の場合 (buffer_unordered) ---
-    // let items = 0..100;
-    // let results_unordered = stream::iter(items)
-    //     .map(process_item)
-    //     .buffer_unordered(concurrency_limit)
-    //     .collect::<Vec<String>>()
-    //     .await;
-    // println!("順序不問の結果: {:?}", results_unordered);
+    println!("結果数: {}", results.len());
 }
 ```
 
