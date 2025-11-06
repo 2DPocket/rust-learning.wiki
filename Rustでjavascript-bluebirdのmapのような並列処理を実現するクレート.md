@@ -19,7 +19,8 @@ Bluebirdの`map`に最も近いのは、イテレータをストリームに変�
 [dependencies]
 tokio = { version = "1", features = ["full"] }
 tokio-stream = "0.1"
-futures-util = "0.3"
+futures = "0.3"
+#futures-utilはfuturesクレートの一部
 ```
 
 #### 🧑‍💻 サンプルコード (Tokio)
