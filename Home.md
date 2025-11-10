@@ -67,4 +67,4 @@
 - [[グローバル変数をmainの先頭で初期化]]
 - [[Rustでjavascript bluebirdのmapのような並列処理を実現するクレート]]
 - [[ilterの戻り値の型impl Iterator＜＞とiterの戻り値の型Iter＜＞の違い]]
-- [[引数で&Vec<&str>と&[&str]のどっちがいい？関数内はfor文でしか使用しない]]
+- [[引数で&Vec＜&str＞ と&[&str]のどっちがいい？関数内はfor文でしか使用しない]]
