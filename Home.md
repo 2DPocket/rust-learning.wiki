@@ -51,6 +51,13 @@
 </details>
 
 <details>
+<summary>並列処理・マルチスレッド</summary>
+
+[[mpsc]]
+
+</details>
+
+<details>
 <summary>GDI, GDI+</summary>
 
 [Crate windows ドキュメント](https://microsoft.github.io/windows-docs-rs/doc/windows/index.html)
