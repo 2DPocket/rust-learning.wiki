@@ -74,3 +74,4 @@
 - [[自己参照エラー]]
 - [[ラッパーとデリゲーション]]
 - [[use宣言の最後にあるas _]]
+- [Result::and_then](https://x.com/rustoftheday/status/1988806624262475906)
