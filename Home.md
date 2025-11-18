@@ -74,7 +74,7 @@
 - [[暗黙的な参照外し（Deref Coercion）]]
 - [[Some(ref mut ...) VS as_mut()]]
 - [[useのself as xxx]]
-- [[Rc Re＜Cell＜T＞＞ と Rc::get_mut]]
+- [[Rc Re＜Cell＜T＞＞ と Rc：：get_mut]]
 - [[グローバル変数をmainの先頭で初期化]]
 - [[Rustでjavascript bluebirdのmapのような並列処理を実現するクレート]]
 - [[ilterの戻り値の型impl Iterator＜＞とiterの戻り値の型Iter＜＞の違い]]
