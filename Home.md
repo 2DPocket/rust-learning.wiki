@@ -80,6 +80,12 @@ AIへの質問の回答等も含まれます。
 
 </details>
 
+<details>
+<summary>プログラミング</summary>
+
+- [[ダーティフラグ]]
+
+</details>
 
 
 <details>
@@ -128,3 +134,7 @@ AIへの質問の回答等も含まれます。
 - [[関数引数のトレイト境界指定　＆dyn vs impl vs ジェネリクス+where]]
 - [[マーカートレイト（Marker Trait）]]
 - [[PhantomData]]
+    - [[PhantomDataの使いどころ　その1]]
+- [[ジェネリクスか関連型か]]    
+- [[構造体フィールドのトレイト境界指定（ジェネリクス vs Box）]]
+- [[Option 「if let some」 vs  「and_then」]]
