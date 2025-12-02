@@ -109,7 +109,8 @@ AIへの質問の回答等も含まれます。
 
 </details>
 
-[The Rust Programming Language 日本語版](https://doc.rust-jp.rs/book-ja/title-page.html#the-rust-programming-language-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88)
+- [The Rust Programming Language 日本語版](https://doc.rust-jp.rs/book-ja/title-page.html#the-rust-programming-language-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88)
+- [[Rust VSCODEでデバッグ]]
 
 # Tips
 - [[ちょいTips]]
