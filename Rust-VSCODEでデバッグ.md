@@ -14,7 +14,7 @@ rustup target add x86_64-pc-windows-gnu
 でインストールする
 
 これをやってもダメでした。
-![image.png](https://image.docbase.io/uploads/b47cdb17-107a-420d-8ba3-acef407f6ad3.png =WxH)
+<img width="2946" height="349" alt="image" src="https://github.com/user-attachments/assets/044c79aa-e242-44d1-a590-03b972c3ab99" />
 ツールチェインが`msvc`を使っているようだ。。。
 
 ツールチェインの状態を`rustup show`で確認。
@@ -95,7 +95,7 @@ rustup toolchain uninstall stable-x86_64-pc-windows-gnu
 
 ## デバッグ
 VSCodeでRustをデバッグしたら変だった。
-![image.png](https://image.docbase.io/uploads/248ce96e-6a34-4fbd-8bba-bcf3c24fac6d.png =WxH)
+<img width="2136" height="301" alt="image" src="https://github.com/user-attachments/assets/1b12ae78-4656-46ef-98cc-634a28a45c10" />
 ステップ実行で、変数の値を確認しようとしたら
 ```
 {data_ptr:"hellosrc/main.rs", length:5}
@@ -129,10 +129,10 @@ VSCodeでRustをデバッグしたら変だった。
 で、事前にこのタスクを設定する必要がある。
 
 `Configure Tasks..`を選択
-![image.png](https://image.docbase.io/uploads/cf0aa53f-6e2c-4444-87e9-cf899996a84d.png =WxH)
+<img width="667" height="782" alt="image" src="https://github.com/user-attachments/assets/c202f9dd-381c-43c3-a366-8c8a6f55c0ae" />
 
 `rust: cargo build`を選択
-![image.png](https://image.docbase.io/uploads/36d13561-31a6-4dc1-9b85-6af2009dc2d5.png =WxH)
+<img width="576" height="124" alt="image" src="https://github.com/user-attachments/assets/e64c3ba3-005f-42a3-9db0-b7e4d0d2046e" />
 
 すると`tasks.json`ファイルが出来る。
 そして、こここの`label`に書かれている値を`preLaunchTask`に設定する。
@@ -154,7 +154,8 @@ VSCodeでRustをデバッグしたら変だった。
 ```
 ## println!の結果がdebug consoleに出力される
 文字化けもする。。。
-![image.png](https://image.docbase.io/uploads/bf226165-acce-4f0a-a824-f9fd2f9b3167.png =WxH)
+<img width="1526" height="1049" alt="image" src="https://github.com/user-attachments/assets/2839ac96-2f59-48d1-a0c1-b9e8c25d14ea" />
+
 `launch.json`の設定で`console`を追加するとterminalに出力されるようになる
 ```json:launch.json
         {
@@ -168,16 +169,16 @@ VSCodeでRustをデバッグしたら変だった。
             "console": "integratedTerminal" // これ!!
         }        
 ```
-![image.png](https://image.docbase.io/uploads/ec8211ed-3cfa-4f8c-8d4b-563e025ff095.png =WxH)
+<img width="1089" height="224" alt="image" src="https://github.com/user-attachments/assets/7ccae467-9dfb-4b26-b4a2-1e7a29340f07" />
 
 
 ## インラインのDebugコマンド
 
-![image.png](https://image.docbase.io/uploads/da7f5726-1fd7-4e92-aa14-9d99486fc828.png =WxH)
+<img width="422" height="278" alt="image" src="https://github.com/user-attachments/assets/a32a40e4-3594-4ed2-a56b-4a5e7314c8fe" />
 の時にコンパイラがLLDBが起動される。
 
 C/C++にしたい。
-![image.png](https://image.docbase.io/uploads/2d9fde56-9543-4baa-b913-3177fdb46a00.png =WxH)
+<img width="1773" height="1194" alt="image" src="https://github.com/user-attachments/assets/f027141d-8d52-48c7-86a2-9389ad2118f3" />
 
 
 
