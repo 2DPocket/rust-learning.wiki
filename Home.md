@@ -2,6 +2,9 @@ Wikiでは、独学したRustの知識をまとめています。
 AIによる補完や編集も活用しています。
 AIへの質問の回答等も含まれます。
 
+- [[Rust]]
+- [[Rust VSCODEでデバッグ]]
+
 <details>
 <summary>お勉強</summary>
 
@@ -109,8 +112,6 @@ AIへの質問の回答等も含まれます。
 
 </details>
 
-- [The Rust Programming Language 日本語版](https://doc.rust-jp.rs/book-ja/title-page.html#the-rust-programming-language-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88)
-- [[Rust VSCODEでデバッグ]]
 
 # Tips
 - [[ちょいTips]]
