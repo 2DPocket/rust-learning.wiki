@@ -16,8 +16,8 @@
 - [Rustlings](https://github.com/rust-lang/rustlings?tab=readme-ov-file#watch-mode)
 - [Dev rust](https://dev.to/t/rust)
 # VSCODE
-vscode: https://code.visualstudio.com/docs/languages/rust
-rust-analyzer: https://rust-analyzer.github.io/manual.html#configuration
+- vscode: https://code.visualstudio.com/docs/languages/rust
+- rust-analyzer: https://rust-analyzer.github.io/manual.html#configuration
 
 ## 参考
 https://zenn.dev/23prime/articles/74cda5a096a3b3
