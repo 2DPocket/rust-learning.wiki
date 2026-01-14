@@ -4,6 +4,7 @@ AIへの質問の回答等も含まれます。
 
 - [[Rust]]
 - [[Rust VSCODEでデバッグ]]
+    - [[Rust VSCODEでデバッグ_旧]]
 
 <details>
 <summary>お勉強</summary>
