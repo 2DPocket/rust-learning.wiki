@@ -1,3 +1,6 @@
+やはり、デバックはCodeLLBDがよい。下記は覚え書きとして残しておく。
+
+
 下記のCodeLLBDでデバック中の変数の値が表示されない件は、解決した。
 [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)の[Windows](https://github.com/vadimcn/codelldb/wiki/Windows)を見るとwindowsのRustupのデフォルトのtoolchainが`x86_64-pc-windows-msvc`らしい。このtoolchainではLLDBのフォーマットに一致しないために変数の値が表示されないらしい。toolchainを`x86_64-pc-windows-gnu`にすれば解決する。
 
